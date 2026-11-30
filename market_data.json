@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29 02:45:20",
-  "last_updated_utc": "2026-11-29 02:45:20 UTC",
+  "last_updated": "2026-11-30 03:03:31",
+  "last_updated_utc": "2026-11-30 03:03:31 UTC",
   "indicators": {
     "Fear & Greed Index": {
       "value": "25",
@@ -23,7 +23,7 @@
     "S&P500 200일 이격도": {
       "value": "-0.36%",
       "delta": "+1.56%p (전일 대비)",
-      "raw": -0.3639945411256118,
+      "raw": -0.3639948739003973,
       "status": "live"
     },
     "Market Breadth": {
