@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-01 10:19:51",
-  "last_updated_utc": "2026-12-01 10:19:51 UTC",
+  "last_updated": "2026-12-02 17:10:21",
+  "last_updated_utc": "2026-12-02 17:10:21 UTC",
   "indicators": {
     "Fear & Greed Index": {
-      "value": "29",
+      "value": "32",
       "delta": "Fear",
-      "raw": 28.8285714285714,
+      "raw": 32.4857142857143,
       "status": "live"
     },
     "VIX 지수": {
-      "value": "21.19",
-      "delta": "-0.77 (전일 대비)",
-      "raw": 21.190000534057617,
+      "value": "18.70",
+      "delta": "-0.56 (전일 대비)",
+      "raw": 18.700000762939453,
       "status": "live"
     },
     "10년물 국채금리": {
-      "value": "4.92%",
-      "delta": "-0.01%p (전일 대비)",
-      "raw": 4.922999858856201,
+      "value": "5.07%",
+      "delta": "+0.02%p (전일 대비)",
+      "raw": 5.072000026702881,
       "status": "live"
     },
     "S&P500 200일 이격도": {
-      "value": "0.23%",
-      "delta": "+0.59%p (전일 대비)",
-      "raw": 0.2262645192246504,
+      "value": "0.99%",
+      "delta": "-0.03%p (전일 대비)",
+      "raw": 0.987708240369245,
       "status": "live"
     },
     "Market Breadth": {
-      "value": "N/A",
-      "delta": "(크롤링 실패)",
-      "raw": null,
-      "status": "error"
+      "value": "66.2%",
+      "delta": "333 / 503 종목 (50일선 상회)",
+      "raw": 66.2027833001988,
+      "status": "live"
     }
   }
 }
