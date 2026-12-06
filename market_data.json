@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05 03:15:34",
-  "last_updated_utc": "2026-12-05 03:15:34 UTC",
+  "last_updated": "2026-12-06 02:55:14",
+  "last_updated_utc": "2026-12-06 02:55:14 UTC",
   "indicators": {
     "Fear & Greed Index": {
       "value": "40",
@@ -17,7 +17,7 @@
     "10년물 국채금리": {
       "value": "5.02%",
       "delta": "-0.05%p (전일 대비)",
-      "raw": 5.022000312805176,
+      "raw": 5.021999835968018,
       "status": "live"
     },
     "S&P500 200일 이격도": {
@@ -27,10 +27,10 @@
       "status": "live"
     },
     "Market Breadth": {
-      "value": "64.0%",
-      "delta": "322 / 503 종목 (50일선 상회)",
-      "raw": 64.01590457256461,
-      "status": "live"
+      "value": "N/A",
+      "delta": "(크롤링 실패)",
+      "raw": null,
+      "status": "error"
     }
   }
 }
